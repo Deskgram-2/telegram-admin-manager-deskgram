@@ -1,0 +1,14 @@
+{
+  "channels": [
+    "https://t.me/example_channel"
+  ],
+  "admins": [
+    "@example_admin_1",
+    "@example_admin_2"
+  ],
+  "permissions": {
+    "post_messages": true,
+    "edit_messages": true,
+    "delete_messages": false
+  }
+}
